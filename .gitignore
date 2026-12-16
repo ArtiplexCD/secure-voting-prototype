@@ -1,0 +1,22 @@
+__pycache__/
+
+# Generated voter/registrar data and keys
+voter_keys/
+shares/
+*.txt
+*.json
+*.pem
+scripts/server.log
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*~
+__pycache__
+
+# OS files
+.DS_Store
+Thumbs.db
+# Keep the dependency list
+!requirements.txt
